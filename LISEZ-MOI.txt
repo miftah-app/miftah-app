@@ -1,0 +1,14 @@
+MIFTAH — V9 enrichie (contenus pédagogiques)
+
+Cette version conserve la structure et le style de V9 et ajoute :
+- leçons développées sur les invocations et sunnas avec arabe, phonétique, sens et références ;
+- parcours de tajwid progressif ;
+- fiches des 25 prophètes nommés dans le Coran avec références coraniques et enseignements ;
+- cours sur les cinq piliers de l’islam ;
+- notions essentielles de foi, purification, halal/haram et comportement ;
+- quiz interactif avec corrections expliquées ;
+- cases de progression enregistrées localement.
+
+Important : contenu pédagogique de départ, à faire relire par une personne qualifiée avant diffusion publique. Les références indiquées servent de repères ; les formulations, traductions, degrés des hadiths et détails juridiques doivent être vérifiés. Les différences reconnues entre écoles sont signalées lorsque nécessaire.
+
+Installation : ouvrir index.html dans un navigateur moderne. Une connexion Internet est nécessaire pour le Coran et les récitations en streaming.
